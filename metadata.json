@@ -1,0 +1,7 @@
+{
+  "name": "EduRoute - Smart Decision System",
+  "description": "A comprehensive decision support system for Egyptian students to find universities, calculate routes, and locate housing using GIS data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
